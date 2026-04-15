@@ -1,23 +1,23 @@
 # Data Analytics Portfolio
 
-Welcome to my data analytics portfolio!
+Welcome to my data analytics portfolio
 
 ## 📁 Projects
 
-### 🎮 Gaming Analysis
+### Gaming Analysis
 - Analysis of gaming industry trends
 - Player behavior insights
-- [View project](./project-1-gaming-analysis/)
+- [View project](./gaming-analysis/)
 
-### 💰 Financial Analysis  
+### Financial Analysis  
 - Stock market analysis
 - Portfolio optimization
-- [View project](./project-2-financial-analysis/)
+- [View project](./financial-analysis/)
 
-## 📊 Datasets
+## Datasets
 All datasets in [`/datasets`](./datasets/) folder
 
-## 🛠️ Tools
+## Tools
 - Python (pandas, numpy, matplotlib, seaborn)
 - Jupyter Notebooks
 - SQL
