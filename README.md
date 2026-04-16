@@ -2,7 +2,7 @@
 
 Welcome to my data analytics portfolio
 
-## 📁 Projects
+## Projects
 
 ### Gaming Analysis
 - Analysis of gaming industry trends
@@ -14,11 +14,8 @@ Welcome to my data analytics portfolio
 - Portfolio optimization
 - [View project](./financial-analysis/)
 
-## Datasets
-All datasets in [`/datasets`](./datasets/) folder
-
 ## Tools
-- Python (pandas, numpy, matplotlib, seaborn)
+- Python (pandas, numpy, matplotlib, seaborn, sqlite3)
 - Jupyter Notebooks
 - SQL
 - Excel
